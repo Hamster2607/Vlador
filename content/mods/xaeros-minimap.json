@@ -1,0 +1,23 @@
+{
+  "name": "Xaero's Minimap",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1bokaNcj",
+      "slug": "xaeros-minimap",
+      "versionId": "p9LXA4V1",
+      "versionNumber": "fabric-26.3-26.6.8",
+      "filename": "xaerominimap-fabric-26.3-26.6.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1bokaNcj/versions/p9LXA4V1/xaerominimap-fabric-26.3-26.6.8.jar",
+      "sha1": "fc7a9b5927e599056a82655a083b90e33294425f",
+      "sha512": "7d8727801c8bd07aeaa845806c5ab067a0311c57f078c9cb4d7b841010c6f8d54edae613d5fdc652eda86c57f132b8d848346e3f81e0242e88f4e36808a055b1",
+      "fileSize": 2233172
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

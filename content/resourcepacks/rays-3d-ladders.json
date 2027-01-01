@@ -1,0 +1,23 @@
+{
+  "name": "RAY's 3D Ladders",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Uupo7yGf",
+      "slug": "rays-3d-ladders",
+      "versionId": "6ubKzVD3",
+      "versionNumber": "2.5",
+      "filename": "RAYs_3D_Ladders_v2.5.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/Uupo7yGf/versions/6ubKzVD3/RAYs_3D_Ladders_v2.5.zip",
+      "sha1": "2c9bc5c3dcc2955e8452c8abd7eac55a7ef56995",
+      "sha512": "4e58efe5875d419c8b5243b8959c5971e1125ec0c05b1e28d15f9b31fae2dbbd015cbf2fd8adfda06f438e5f3e96f84848a1211dfbcace05ee4a4488af6e7ff6",
+      "fileSize": 2272214
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

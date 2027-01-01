@@ -1,0 +1,23 @@
+{
+  "name": "Entity Culling",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "NNAgCjsB",
+      "slug": "entityculling",
+      "versionId": "GhNW7PQ9",
+      "versionNumber": "1.12.3",
+      "filename": "entityculling-fabric-1.12.3-mc26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar",
+      "sha1": "c16a0d4d72857fe7a19dafc9aea51421d0ebe06d",
+      "sha512": "a24630490778a954c48965e5ded3fe9f095389cd5617b839bb95365cd6fdb2b0cf371df693cd9f71d1e9027fefcbd6161f748d959981ebdd4e6b66b3eeeb41e4",
+      "fileSize": 1525400
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Lithostitched",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "XaDC71GB",
+      "slug": "lithostitched",
+      "versionId": "bP80o08Y",
+      "versionNumber": "2.0.8-fabric-26.3",
+      "filename": "lithostitched-2.0.8-fabric-26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/XaDC71GB/versions/bP80o08Y/lithostitched-2.0.8-fabric-26.3.jar",
+      "sha1": "fd225c6407c1e104c70be0d35ffd9f6ae241eb77",
+      "sha512": "2d0f5e68dd7534353fcd94e0b22237d05d7a175a19484fc5f836709ac7144c9e6d3748c0d4d425d59d3cee96f52d1abfa31d9b9974543523f7695f70957ff612",
+      "fileSize": 1056586
+    }
+  },
+  "dependents": [
+    "lWDHr9jE"
+  ],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

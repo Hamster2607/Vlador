@@ -1,0 +1,23 @@
+{
+  "name": "Motschen's Better Leaves",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "uvpymuxq",
+      "slug": "better-leaves",
+      "versionId": "w4ReEpuG",
+      "versionNumber": "9.6",
+      "filename": "Better-Leaves-9.6.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+      "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
+      "sha512": "793dacaca4c200656e8875195e42975ecb628af114e13aad2059368b51cf45f00280f86075368e9adf492e847718a9d593bdf481664e10cf1aa9628d2a51a8d6",
+      "fileSize": 1977146
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

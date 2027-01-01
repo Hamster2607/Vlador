@@ -1,0 +1,44 @@
+{
+  "name": "Fabric API",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "P7dR8mSH",
+      "slug": "fabric-api",
+      "versionId": "uim1dISX",
+      "versionNumber": "0.170.0+26.3",
+      "filename": "fabric-api-0.170.0+26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar",
+      "sha1": "da692dc95948b14896fa9b1dc1e16b6dcfeff7c9",
+      "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854",
+      "fileSize": 1838256
+    }
+  },
+  "dependents": [
+    "1bokaNcj",
+    "1eAoo2KR",
+    "7pdlDpFR",
+    "EsAfCjCV",
+    "LN9BxssP",
+    "NNAgCjsB",
+    "NcUtCpym",
+    "OsZiaDHq",
+    "SNVQ2c0g",
+    "WhbRG4iK",
+    "XaDC71GB",
+    "ZouiUX7t",
+    "fM515JnW",
+    "lWDHr9jE",
+    "m5T5xmUy",
+    "mOgUt4GM",
+    "orXAsira",
+    "smUP7V3r",
+    "w7ThoJFB",
+    "yBW8D80W"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

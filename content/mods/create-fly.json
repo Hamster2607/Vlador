@@ -1,0 +1,23 @@
+{
+  "name": "Create Fly",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "dKvj0eNn",
+      "slug": "create-fly",
+      "versionId": "uVANN3XY",
+      "versionNumber": "26.3-6.0.9-3",
+      "filename": "create-fly-26.3-6.0.9-3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/dKvj0eNn/versions/uVANN3XY/create-fly-26.3-6.0.9-3.jar",
+      "sha1": "e76ed1bebe6c541edabd8c024ad98a720da1f5b4",
+      "sha512": "ae22bf2d68ba42a50642b051fd7f6bc4bc39757290a731b66cdb54dab6939ba91b4f722834e2e6b10f8288bf0ae536ab588471b7bf5f638fb175ea520a6bbc39",
+      "fileSize": 21573964
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

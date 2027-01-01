@@ -1,0 +1,23 @@
+{
+  "name": "Xaero's World Map",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "NcUtCpym",
+      "slug": "xaeros-world-map",
+      "versionId": "xmFrv3cZ",
+      "versionNumber": "fabric-26.3-1.47.10",
+      "filename": "xaeroworldmap-fabric-26.3-1.47.10.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NcUtCpym/versions/xmFrv3cZ/xaeroworldmap-fabric-26.3-1.47.10.jar",
+      "sha1": "7191de596d3a0824d9b6f0e6887df57bf62caf30",
+      "sha512": "dfef772793b95af273bb2cc3a5e577f1c49c8a23acc242ec6be30e9533b61608006ef15f701844b2366e94554f0d50427dfa9566c5957e66d6f791a7b60de309",
+      "fileSize": 1488734
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

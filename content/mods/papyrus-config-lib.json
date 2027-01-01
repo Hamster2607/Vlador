@@ -1,0 +1,25 @@
+{
+  "name": "Papyrus Config Library",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "LN9BxssP",
+      "slug": "papyrus-config-lib",
+      "versionId": "Ns1pRomp",
+      "versionNumber": "1.1.0-fabric-mc26.3",
+      "filename": "papyrus-1.1.0-fabric-mc26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/LN9BxssP/versions/Ns1pRomp/papyrus-1.1.0-fabric-mc26.3.jar",
+      "sha1": "1f96d7f390704cc82f0d4a72a947cc307e1a0f29",
+      "sha512": "d2ffee5340c3419e12a402dca6a1982b97f8afe9b01fac5f18e0df0029480f2dc6a69e821dc265c748d917848b1c0ad3fa722ea7fef900d02b1666a4c915e40a",
+      "fileSize": 1200344
+    }
+  },
+  "dependents": [
+    "smUP7V3r"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

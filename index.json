@@ -1,0 +1,168 @@
+{
+  "files": [
+    {
+      "path": "content/mods/ambientsounds.json",
+      "sha1": "577adbb5475c12e752e791aa4931c702eabe327c"
+    },
+    {
+      "path": "content/mods/appleskin.json",
+      "sha1": "c51ba37dcafc38c6645a6b657c4a192b489238db"
+    },
+    {
+      "path": "content/mods/bettergrassify.json",
+      "sha1": "2e1353fb382b7d6645334cd49c3f87a5c236744d"
+    },
+    {
+      "path": "content/mods/cape-provider.json",
+      "sha1": "f23b7e1d0ffec26543aa6199cbc7cadfd646507d"
+    },
+    {
+      "path": "content/mods/cave-dust-rethinking.json",
+      "sha1": "ad097c7309c6cb371a35fe70a9f68f9f021bf40b"
+    },
+    {
+      "path": "content/mods/cloth-config.json",
+      "sha1": "ccb9aa1393410ba35d5e8cf91c9108624bd12071"
+    },
+    {
+      "path": "content/mods/create-fly.json",
+      "sha1": "fc84d82facd208a605704f5c0031fb92e3c69a53"
+    },
+    {
+      "path": "content/mods/creativecore.json",
+      "sha1": "1158e204ddb16f2616669757082b02243a75bed9"
+    },
+    {
+      "path": "content/mods/distanthorizons.json",
+      "sha1": "e1f21f4b87f3d888dec4f1463137e8226221fe8f"
+    },
+    {
+      "path": "content/mods/distanthorizonsapi.json",
+      "sha1": "953491a8c7e08c2ffda64c93d678eb380f5d5315"
+    },
+    {
+      "path": "content/mods/durability-tooltip.json",
+      "sha1": "9ada3c955bd7486b6ab7fb806b8666ed7e7db068"
+    },
+    {
+      "path": "content/mods/entityculling.json",
+      "sha1": "53fbdf792367e64169cae7b3dfff7495d123f2d4"
+    },
+    {
+      "path": "content/mods/fabric-api.json",
+      "sha1": "0e5419b4c89c6acd83decd4604b1c825992d6e13"
+    },
+    {
+      "path": "content/mods/fabric-language-kotlin.json",
+      "sha1": "4427af05715153aedef446f48aa73eb0292076ac"
+    },
+    {
+      "path": "content/mods/fallingleaves.json",
+      "sha1": "35ab366774a3bd392991bd5bb993c2aef99d593d"
+    },
+    {
+      "path": "content/mods/ferrite-core.json",
+      "sha1": "2c61b4b21f2f177136caa7c3079142ba47242540"
+    },
+    {
+      "path": "content/mods/iris.json",
+      "sha1": "082cbb74765894d1b04be17468c207549a249622"
+    },
+    {
+      "path": "content/mods/lambdynamiclights.json",
+      "sha1": "7580f9db1a433729c983834c1fe1ea1155f09192"
+    },
+    {
+      "path": "content/mods/lithostitched.json",
+      "sha1": "92bff6b899f249545174fbc65f234f280ade32f6"
+    },
+    {
+      "path": "content/mods/modmenu.json",
+      "sha1": "6be2b8f63c24d9e7628db277ad0eba6f7f0b5aaf"
+    },
+    {
+      "path": "content/mods/mouse-tweaks.json",
+      "sha1": "9855877f35a32179499ab50d744b602e99ed586a"
+    },
+    {
+      "path": "content/mods/mru.json",
+      "sha1": "73585cb2070238fa5662a93e8f294ae22f1b8fa7"
+    },
+    {
+      "path": "content/mods/papyrus-config-lib.json",
+      "sha1": "61cc6e818e8c0fa397c9ef571b8b695542c1953f"
+    },
+    {
+      "path": "content/mods/placeholder-api.json",
+      "sha1": "742f5fcf057ac1a939cbe166424938d89a2217c0"
+    },
+    {
+      "path": "content/mods/simple-voice-chat.json",
+      "sha1": "4423d8d6bd1c858415154874f9a6a48396e78d08"
+    },
+    {
+      "path": "content/mods/sodium-extra.json",
+      "sha1": "450ee68c6c3a8ab052fdb964ad82861d5fbd849a"
+    },
+    {
+      "path": "content/mods/sodium.json",
+      "sha1": "de52f9bae1a0ab659635e2b2fd716bf26ae064b4"
+    },
+    {
+      "path": "content/mods/sound-physics-remastered.json",
+      "sha1": "9d7d95c9e2cd1a88a2d621ac8aa0c808b6ae9a7a"
+    },
+    {
+      "path": "content/mods/sound.json",
+      "sha1": "8352b0961b23849a9e6fd2bcd403265025eac17e"
+    },
+    {
+      "path": "content/mods/tectonic.json",
+      "sha1": "edababd2803c946ffacab48679cbed8c62813437"
+    },
+    {
+      "path": "content/mods/xaeros-minimap.json",
+      "sha1": "7a765fd210baf4428e49303944d95a267dacf1da"
+    },
+    {
+      "path": "content/mods/xaeros-world-map.json",
+      "sha1": "84e6c4e6c9851ccc503df76370fc385fd2bb593b"
+    },
+    {
+      "path": "content/mods/yacl.json",
+      "sha1": "80ed142d7340e2f2a514c5109010780162cdc264"
+    },
+    {
+      "path": "content/mods/zoomify.json",
+      "sha1": "447a95fe065e21938a1d313256abf4f514e9d470"
+    },
+    {
+      "path": "content/resourcepacks/better-leaves.json",
+      "sha1": "402925f05567f82b2e17cb3c1d7f73c6063aa7f1"
+    },
+    {
+      "path": "content/resourcepacks/fancy-crops.json",
+      "sha1": "56809e6b1362c308b08708d0a94e79a38cfb3912"
+    },
+    {
+      "path": "content/resourcepacks/new-glowing-ores.json",
+      "sha1": "3aebcd0c14ee9a98e1733bd12855cae0b8e830c3"
+    },
+    {
+      "path": "content/resourcepacks/rays-3d-ladders.json",
+      "sha1": "ee9f09172177c7fe81206a93814f1d08d00519e0"
+    },
+    {
+      "path": "content/resourcepacks/rays-3d-rails.json",
+      "sha1": "36d19c6a9b15eedc05cb6b2855d85c91f9078e59"
+    },
+    {
+      "path": "content/shaders/complementary-reimagined.json",
+      "sha1": "24c47894c82684e6be29bad82870abb4d2e76ad1"
+    },
+    {
+      "path": "content/shaders/photon-shader.json",
+      "sha1": "16e3143aeb97de8a47bc7b35003d060b216cccab"
+    }
+  ]
+}

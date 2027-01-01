@@ -1,0 +1,23 @@
+{
+  "name": "(Bee's) Fancy Crops",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "UGEVQ6t9",
+      "slug": "fancy-crops",
+      "versionId": "I3d6FlUX",
+      "versionNumber": "1.4",
+      "filename": "Fancy Crops v1.4.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/I3d6FlUX/Fancy%20Crops%20v1.4.zip",
+      "sha1": "a247188ff93c19045cda4344d80e3cb6e1b00494",
+      "sha512": "9c011f98c144569863303f4bbedb92e6cd008f40f2056fc8a061095738a475a7b965f99c2bda1510bce0e6a6ed3730d01d767658876e00457c08ab7b190db18a",
+      "fileSize": 93156
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

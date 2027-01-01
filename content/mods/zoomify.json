@@ -1,0 +1,23 @@
+{
+  "name": "Zoomify (Zoom)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "w7ThoJFB",
+      "slug": "zoomify",
+      "versionId": "TmQ26dl5",
+      "versionNumber": "2.17.2+mc26.3",
+      "filename": "zoomify-2.17.2+mc26.3-universal.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar",
+      "sha1": "e32d4b48c0e07cc38056594836834f5cafd5cbc9",
+      "sha512": "5565307333e60c837a0fce541833a6c424f5f1f26115dafb7a035d4ba6d74ef56c9b3230b8511b04f70ce3b8148ec31fd444f58762cb618673f6412ec4775c2d",
+      "fileSize": 580221
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

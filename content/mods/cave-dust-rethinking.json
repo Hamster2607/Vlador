@@ -1,0 +1,23 @@
+{
+  "name": "Cave Dust Rethinking",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "7pdlDpFR",
+      "slug": "cave-dust-rethinking",
+      "versionId": "HxqwhvX5",
+      "versionNumber": "3.5.0+26.3-fabric",
+      "filename": "cave_dust_rethinking-3.5.0+26.3-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7pdlDpFR/versions/HxqwhvX5/cave_dust_rethinking-3.5.0%2B26.3-fabric.jar",
+      "sha1": "6894c3e8737846f7b7c523995d1f9b780023deca",
+      "sha512": "c977e0b5ef0cf2962ba572b630538883b3c4ee67d61cc03e6d3dd8cf9a25b1bcf2070fd0f349bbd428d69ba9008d33ca14c0ef6ee49e8b15e666da4df9203552",
+      "fileSize": 151399
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

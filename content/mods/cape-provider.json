@@ -1,0 +1,23 @@
+{
+  "name": "Cape Provider",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "orXAsira",
+      "slug": "cape-provider",
+      "versionId": "lnHTo4mY",
+      "versionNumber": "6.0.0",
+      "filename": "cape-provider-6.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/orXAsira/versions/lnHTo4mY/cape-provider-6.0.0.jar",
+      "sha1": "1a766a2c83161ff2abf333862f001695d287a3a7",
+      "sha512": "07828637512433db6fb4d27bb33c19ceda7706e441579a669ebe958c020039a96bf268b72f8e6e222ef98edd5d27b13e68ef2c4c61a9976c64ee95e02d2f57e1",
+      "fileSize": 229038
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

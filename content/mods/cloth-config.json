@@ -1,0 +1,30 @@
+{
+  "name": "Cloth Config API",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "9s6osm5g",
+      "slug": "cloth-config",
+      "versionId": "vlfDgGDj",
+      "versionNumber": "26.3.172+fabric",
+      "filename": "cloth-config-fabric-26.3.172.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
+      "sha1": "83eca40de4d9fa74ea5c4963ac580493934480d3",
+      "sha512": "cc6b872837c1c9080a506293cc14dfc9144fa6bc1d0c28ad4cd8ecc88449e71353f30276f7b76078cf06f29cb4b63027c0062955f2ecefc80302f694aad421fc",
+      "fileSize": 1135848
+    }
+  },
+  "dependents": [
+    "WhbRG4iK"
+  ],
+  "optionalDependents": [
+    "9eGKb6K1",
+    "m5T5xmUy",
+    "qyVF9oeo"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}
