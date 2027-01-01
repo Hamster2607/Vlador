@@ -163,6 +163,346 @@
     {
       "path": "content/shaders/photon-shader.json",
       "sha1": "16e3143aeb97de8a47bc7b35003d060b216cccab"
+    },
+    {
+      "path": "overrides/.mods/cape-provider/texture-cache/providers.json",
+      "sha1": "334d69f11b1454792156bec388cff5ec0820e363"
+    },
+    {
+      "path": "overrides/config/DistantHorizons.toml",
+      "sha1": "498bab2c48b9afb668e37f412f9547819f42e9c9"
+    },
+    {
+      "path": "overrides/config/MouseTweaks.cfg",
+      "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794"
+    },
+    {
+      "path": "overrides/config/appleskin.json5",
+      "sha1": "a838f54303b91a5b03b748d31ef15d5b7169284a"
+    },
+    {
+      "path": "overrides/config/bettergrass.json",
+      "sha1": "159e8d9d67cb6ca450e5d5ffa83da54fb7e4e455"
+    },
+    {
+      "path": "overrides/config/cape-provider/config.json",
+      "sha1": "c681473a05014673795b34e6ded47eebc790d962"
+    },
+    {
+      "path": "overrides/config/cavedust.json",
+      "sha1": "e2b1dea39aedff9f3af2d8578b392e99dbb8b049"
+    },
+    {
+      "path": "overrides/config/create/client.json",
+      "sha1": "678f0d3ce5e7b63030f991e42dd0639fe8b9d699"
+    },
+    {
+      "path": "overrides/config/create/common.json",
+      "sha1": "0af379278395c0347b37d5730f62a7e82913346c"
+    },
+    {
+      "path": "overrides/config/create/server.json",
+      "sha1": "207168e2dd5926d0e8a2c187099be257385ab674"
+    },
+    {
+      "path": "overrides/config/creativecore-client.json",
+      "sha1": "2ac12a74fc6c40a697dfeb4ee9eda22e9241a6b7"
+    },
+    {
+      "path": "overrides/config/durabilitytooltip-common.toml",
+      "sha1": "bb147cfe7554e1c5beeec4aeea37c6b61469bce8"
+    },
+    {
+      "path": "overrides/config/entityculling.json",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b"
+    },
+    {
+      "path": "overrides/config/fallingleaves2.json",
+      "sha1": "2aed469dfffb743c696d921e67833bb39fb8efed"
+    },
+    {
+      "path": "overrides/config/ferritecore.mixin.properties",
+      "sha1": "317f1bb4000b67aa88f5c175dd1cc6364ea8847a"
+    },
+    {
+      "path": "overrides/config/flywheel-client.json",
+      "sha1": "d808efad6733cb0f04cf665cbe8e1538550c1e74"
+    },
+    {
+      "path": "overrides/config/iris-excluded.json",
+      "sha1": "20bd3420b5c911402ac289c154b56ac1dd8f84ba"
+    },
+    {
+      "path": "overrides/config/iris.properties",
+      "sha1": "298086694d03c2a078f54ea3993f64605dd3346d"
+    },
+    {
+      "path": "overrides/config/lambdynlights.toml",
+      "sha1": "714234d07eecfdc2edade548390ba929324686bc"
+    },
+    {
+      "path": "overrides/config/lithostitched.json",
+      "sha1": "9ae03c2dafdba47d9518aae1865d20e5abadbe03"
+    },
+    {
+      "path": "overrides/config/modmenu.json",
+      "sha1": "54dd4a624297ab4f36a4c201f2621ed8d08bfe6d"
+    },
+    {
+      "path": "overrides/config/papyrus-client.toml",
+      "sha1": "93c6327f6e7caed4cd3d1df16839b33164e2a281"
+    },
+    {
+      "path": "overrides/config/papyrus-server.toml",
+      "sha1": "ed3ac5ca4f26c7e1ef22605e379279082d8db469"
+    },
+    {
+      "path": "overrides/config/papyrus/defaults/!README.txt",
+      "sha1": "67eb07448dec84447b91721a302d4c79ede128ae"
+    },
+    {
+      "path": "overrides/config/papyrus/defaults/durabilitytooltip-common.toml",
+      "sha1": "9bed6ea967eb39de7924ed375f0c16e3d48ac6af"
+    },
+    {
+      "path": "overrides/config/papyrus/defaults/papyrus-client.toml",
+      "sha1": "2c97efa7fc94487dc19fb651beec4c2c6f67281a"
+    },
+    {
+      "path": "overrides/config/papyrus/defaults/papyrus-server.toml",
+      "sha1": "959eadc7db9163f4b777d646ead21434d5055de4"
+    },
+    {
+      "path": "overrides/config/ponder-client.json",
+      "sha1": "fa6d2aabf7af8e8465e48e025727f15c04cf301e"
+    },
+    {
+      "path": "overrides/config/sodium-extra-options.json",
+      "sha1": "e9e6e4ab6aa207d5c27dc9b564076eaf52b0977e"
+    },
+    {
+      "path": "overrides/config/sodium-extra.properties",
+      "sha1": "e90b2514226a0624cf42112b42477f9872598b89"
+    },
+    {
+      "path": "overrides/config/sodium-mixins.properties",
+      "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c"
+    },
+    {
+      "path": "overrides/config/sodium-options.json",
+      "sha1": "d5dc8b626a86fea96cf1dc5c6128bee01b08514b"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/occlusion.properties",
+      "sha1": "0c39bc1ec4b2ac839c49d38abbded87f25755eb8"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/reflectivity.properties",
+      "sha1": "f535269c4173ed9c499611b9f595befc02d512cf"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/sound_rates.properties",
+      "sha1": "3e888587c4f9907f2c311baf157151ac6fc6c56b"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/soundphysics.properties",
+      "sha1": "f19e89b002596ede2b4b5a528ddb12180db6ac93"
+    },
+    {
+      "path": "overrides/config/sounds/chat.json",
+      "sha1": "66f84c74bbf6bb690826903a104411184c8050d0"
+    },
+    {
+      "path": "overrides/config/sounds/event.json",
+      "sha1": "74b54341d1f0cdae20baf60e5c47b02c0f67c32a"
+    },
+    {
+      "path": "overrides/config/sounds/mod_utils.json",
+      "sha1": "30368d5d02ae92522b50c71ba3724017ac3fa13e"
+    },
+    {
+      "path": "overrides/config/sounds/ui.json",
+      "sha1": "9ea5a7a3143483305d44fd02aa002fad7f92977f"
+    },
+    {
+      "path": "overrides/config/sounds/world.json",
+      "sha1": "86d2c9e0b32e297fde8a8854267897345c2eaa69"
+    },
+    {
+      "path": "overrides/config/tectonic.json",
+      "sha1": "44518263bffd720b8c96d3decb8e1761afa31bdf"
+    },
+    {
+      "path": "overrides/config/transition.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"
+    },
+    {
+      "path": "overrides/config/trender.json",
+      "sha1": "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0"
+    },
+    {
+      "path": "overrides/config/vanillin-client.json",
+      "sha1": "5ef1798cab832a65488a602f3d61b0911bc8f04c"
+    },
+    {
+      "path": "overrides/config/voicechat/category-volumes.properties",
+      "sha1": "8416bbe0743249676e7ebadf8905f06bc3f7d6ac"
+    },
+    {
+      "path": "overrides/config/voicechat/player-volumes.properties",
+      "sha1": "7dfbbc24e0f07706c5f2f837c6acb2510e5140ae"
+    },
+    {
+      "path": "overrides/config/voicechat/translations.properties",
+      "sha1": "51ed6d74ce390b2219a85fb3cfdad19c85039d79"
+    },
+    {
+      "path": "overrides/config/voicechat/username-cache.json",
+      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f"
+    },
+    {
+      "path": "overrides/config/voicechat/voicechat-client.properties",
+      "sha1": "27e206e85dd21d6aae85fc9901d1185b616ec526"
+    },
+    {
+      "path": "overrides/config/voicechat/voicechat-server.properties",
+      "sha1": "d8ea2be2fd22360b8cbc1f376a59a6045c51ebdb"
+    },
+    {
+      "path": "overrides/config/xaero/lib/client.cfg",
+      "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf"
+    },
+    {
+      "path": "overrides/config/xaero/lib/common.cfg",
+      "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b"
+    },
+    {
+      "path": "overrides/config/xaero/lib/profiles/default.cfg",
+      "sha1": "253bac0f5181c8db8e488832c46a8d40018650cf"
+    },
+    {
+      "path": "overrides/config/xaero/lib/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/client.cfg",
+      "sha1": "a18a4a75d6f033c35ecde56c14306760715a3a19"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/common.cfg",
+      "sha1": "de09f45b29b264432b80d34bb0c336bd552fb9ee"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/default_radar_categories_client.json",
+      "sha1": "90e468c918b05df2dfe8d8b2b802e82950cd1628"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/default_radar_categories_server.json",
+      "sha1": "c247867b018103357eb4015059fe209cc562de51"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/profiles/default.cfg",
+      "sha1": "f2f6ac1fbc53ce3a08e002735fefd93bed2db8ab"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "sha1": "2b8d12369471b57bfa6426254b2170bc8e6b3b88"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/client.cfg",
+      "sha1": "27b70648a1bccd0561ae94c0a1a978f283893dea"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/common.cfg",
+      "sha1": "c3c64f24c8d33940264147473e4a1c8ba5c219ff"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/profiles/default.cfg",
+      "sha1": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "overrides/config/xaerohud.txt",
+      "sha1": "7235e01cb97f766d1411ce97cdf65329297093c2"
+    },
+    {
+      "path": "overrides/config/xaeropatreon.txt",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "overrides/config/yacl.json5",
+      "sha1": "622920f29084efcd3a8d0b2a0ea0756fece182d2"
+    },
+    {
+      "path": "overrides/config/zoomify.json",
+      "sha1": "d9a9878c8753f2580a0b43eb6afd7c6dfec31902"
+    },
+    {
+      "path": "overrides/data/fabric_default_resource_packs.json",
+      "sha1": "498110c8067a11039e1770abd7a9441280c2d23a"
+    },
+    {
+      "path": "overrides/icon.png",
+      "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
+    },
+    {
+      "path": "overrides/options.txt",
+      "sha1": "005038a88da06ba9c2b3a4df923d05a95dbec5b8"
+    },
+    {
+      "path": "overrides/packweaver.jar",
+      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
+    },
+    {
+      "path": "overrides/servers.dat",
+      "sha1": "3f513e700539a568e89d9dcc353ee4e3b0623570"
+    },
+    {
+      "path": "overrides/xaero/minimap/Multiplayer_Hamster2607.aternos.me/config.txt",
+      "sha1": "f94f4469b5d7c58cb02ca40e3548b186c9f5155c"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/dimension_config.txt",
+      "sha1": "a33b2cda96c216eb117bb126578b9564fdc9276c"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/.lock",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/0_0.zip",
+      "sha1": "7a420b9e905392ecfa1b92ea7d98a381db40395f"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/1_0.zip",
+      "sha1": "a3e9ad17af08f1130238373593c24b67b8ef4117"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/cache/1/0_0.xwmc",
+      "sha1": "edb63b496d34af138727a630e96ae11506d2f9de"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/cache/2/0_0.xwmc",
+      "sha1": "3ddbb1da07c0c5fbac6c05da9bbcadaf023b36cf"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/cache/3/0_0.xwmc",
+      "sha1": "be06cb8968fa0315f627217901786a77af467af5"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/cache_1/0_0.xwmc.outdated",
+      "sha1": "0a515bee79868c03bc4724f6a061424243d7c00d"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/server_config.txt",
+      "sha1": "140091d22949c17031a31a791929d7308e3cb3a9"
     }
   ]
 }
