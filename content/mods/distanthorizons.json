@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "uCdwusMi",
       "slug": "distanthorizons",
-      "versionId": "XaC1n3Jz",
-      "versionNumber": "3.5.0-26.3",
-      "filename": "DistantHorizons-3.5.0-26.3-fabric-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/uCdwusMi/versions/XaC1n3Jz/DistantHorizons-3.5.0-26.3-fabric-neoforge.jar",
-      "sha1": "2fb8bd9dff06aadadc9f95af9454273247b641d2",
-      "sha512": "930a241627a9f8d2b5ed324a3092b01b0844bdd15553375d9820cdf626329ae071d5cd888ead6957e8694fb6a91f4aeb45c68ae7d1863d3432ed2d034affda9e",
-      "fileSize": 29802341
+      "versionId": "76CRwgQe",
+      "versionNumber": "3.4.0-26.3",
+      "filename": "DistantHorizons-3.4.0-26.3-fabric-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/uCdwusMi/versions/76CRwgQe/DistantHorizons-3.4.0-26.3-fabric-neoforge.jar",
+      "sha1": "a2ca060622d127ca42db295112c8986423fb53c9",
+      "sha512": "b854e1dfb760684031e42937ac972afef870f69861177d33f5987c5839de5d2db4747a6acc73815aae738bff26eade7348a0f9eef2f7a1cb769d504e1b2aab1f",
+      "fileSize": 30645374
     }
   },
   "dependents": [],

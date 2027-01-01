@@ -13,10 +13,10 @@ fovEffectScale:1.0
 darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75
-preferredGraphicsBackend:"default"
+preferredGraphicsBackend:"opengl"
 graphicsPreset:"custom"
 prioritizeChunkUpdates:1
-fullscreen:true
+fullscreen:false
 exclusiveFullscreen:true
 macFullscreenMenuVisibility:false
 gamma:1.0

@@ -34,11 +34,7 @@
     },
     {
       "path": "content/mods/distanthorizons.json",
-      "sha1": "e1f21f4b87f3d888dec4f1463137e8226221fe8f"
-    },
-    {
-      "path": "content/mods/distanthorizonsapi.json",
-      "sha1": "953491a8c7e08c2ffda64c93d678eb380f5d5315"
+      "sha1": "09b764ba8d81e8f87e4b901d0f5683661f929cf0"
     },
     {
       "path": "content/mods/durability-tooltip.json",
@@ -166,7 +162,43 @@
     },
     {
       "path": "overrides/.mods/cape-provider/texture-cache/providers.json",
+      "sha1": "533e802188a73d0ed6d98c4833f15a6287162cdf"
+    },
+    {
+      "path": "overrides/.packweaver-state.json",
+      "sha1": "a5d599d4456a86b3e55a38cb7bd6474c0192ff0e"
+    },
+    {
+      "path": "overrides/.packweaver/base/3179494f7ee620bc86b59244207ff8bb639c5628",
+      "sha1": "2fb8bd9dff06aadadc9f95af9454273247b641d2"
+    },
+    {
+      "path": "overrides/.packweaver/base/439a83aaa06e7931b565465db83dc923206a0be8",
+      "sha1": "3ce9693d71c0f83e6cd2c991672ad16e2a049e5e"
+    },
+    {
+      "path": "overrides/.packweaver/base/6573d622165d4f0ff5b0d063ce9daf2bf1d55149",
+      "sha1": "298086694d03c2a078f54ea3993f64605dd3346d"
+    },
+    {
+      "path": "overrides/.packweaver/base/b0927ad402af25cbfaf80d86f8dcd2ece03046fc",
       "sha1": "334d69f11b1454792156bec388cff5ec0820e363"
+    },
+    {
+      "path": "overrides/.packweaver/base/d9c4b7496be5d63f999c574ef4a72315e484a5d1",
+      "sha1": "7a420b9e905392ecfa1b92ea7d98a381db40395f"
+    },
+    {
+      "path": "overrides/.packweaver/modpack.json",
+      "sha1": "f23170caa69481bfa4b53ab0ffb4e4179e93cc4d"
+    },
+    {
+      "path": "overrides/.packweaver/unlock",
+      "sha1": "70efae43c64e2981fcece4eb159da6d95eeca34c"
+    },
+    {
+      "path": "overrides/XaeroWaypoints_BACKUP240807/Multiplayer_Hamster2607.aternos.me/config.txt",
+      "sha1": "f94f4469b5d7c58cb02ca40e3548b186c9f5155c"
     },
     {
       "path": "overrides/config/DistantHorizons.toml",
@@ -234,7 +266,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "298086694d03c2a078f54ea3993f64605dd3346d"
+      "sha1": "21eb4fe6c7e52fe9a3451ef70ceb558ebb490d29"
     },
     {
       "path": "overrides/config/lambdynlights.toml",
@@ -453,8 +485,12 @@
       "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
     },
     {
+      "path": "overrides/modpack.url",
+      "sha1": "3e6f6d5477b8cb083aaaec2d12ac38054824de7f"
+    },
+    {
       "path": "overrides/options.txt",
-      "sha1": "005038a88da06ba9c2b3a4df923d05a95dbec5b8"
+      "sha1": "e98014346ac0bf07b876dd0844c1a62873b4b89c"
     },
     {
       "path": "overrides/packweaver.jar",
@@ -499,6 +535,10 @@
     {
       "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/cache_1/0_0.xwmc.outdated",
       "sha1": "0a515bee79868c03bc4724f6a061424243d7c00d"
+    },
+    {
+      "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/null/mw$-1944808859/cache_1/1_0.xwmc.outdated",
+      "sha1": "d1417f34cb59bb9f0af396499184abe4f63e2765"
     },
     {
       "path": "overrides/xaero/world-map/Multiplayer_Hamster2607.aternos.me/server_config.txt",

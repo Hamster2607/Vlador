@@ -1,6 +1,6 @@
 # Vlador
 
-**Minecraft 26.3 · Fabric 0.20.1**, 29 mods (5 dependencies), 5 resource packs, 2 shaders
+**Minecraft 26.3 · Fabric 0.20.1**, 28 mods (5 dependencies), 5 resource packs, 2 shaders
 
 ## Contents
 
@@ -14,8 +14,7 @@
 - [Complementary Shaders - Reimagined](https://modrinth.com/project/complementary-reimagined) `r5.10.1`
 - [Create Fly](https://modrinth.com/project/create-fly) `26.3-6.0.9-3`
 - [CreativeCore](https://modrinth.com/project/creativecore) `2.14.25`
-- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.5.0-26.3`
-- [Distant Horizons API](https://modrinth.com/project/distanthorizonsapi) `7.3.0`
+- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.0-26.3`
 - [Durability Tooltip](https://modrinth.com/project/durability-tooltip) `1.3.0.1-fabric-mc26.3`
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.3`
 - [Fabric API](https://modrinth.com/project/fabric-api) `0.170.0+26.3`
